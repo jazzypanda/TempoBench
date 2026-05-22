@@ -1,0 +1,3 @@
+dataset_name,model,seed,epochs,batch_size,hidden_dim,test_accuracy,test_shuffle_accuracy,test_reverse_accuracy,tius_shuffle,tius_reverse,test_ece,test_spike_rate,select_best_val,best_epoch,best_val_accuracy,num_samples,train_size,test_size,source_file
+nmnist_smoke,count_mlp,0,1,128,256,0.21875,0.21875,0.21875,0.0,0.0,0.37333136796951294,0.3649366796016693,False,-1,-1.0,3000,1700,1000,results/autodl_v100/nmnist_smoke/nmnist_count_smoke.json
+nmnist_smoke,recurrent_lif_snn,0,1,64,128,0.0625,0.0625,0.0625,0.0,0.0,0.37966927886009216,0.33488160371780396,False,-1,-1.0,3000,1700,1000,results/autodl_v100/nmnist_smoke/nmnist_reclif_smoke.json

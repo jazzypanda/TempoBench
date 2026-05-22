@@ -1,0 +1,4 @@
+dataset,domain,count_model,count_clean,count_shuffle,count_tius,temporal_model,temporal_clean,temporal_shuffle,temporal_tius,interpretation
+Classic SHD,speech spikes,CountMLP,0.5392,0.5392,0.0000,RecurrentLIFSNN,0.7666,0.3154,0.6298,strong count shortcut plus temporal signal
+Temporal-SHD,speech spikes,CountMLP,0.0537,0.0537,0.0000,RecurrentLIFSNN,0.4758,0.0562,0.9857,timing-dominant after count shortcut removal
+DVS-Gesture binary,event vision,CountMLP,0.6313,0.6313,0.0000,RecurrentLIFSNN,0.6932,0.6679,0.0419,strong count shortcut with mild timing signal

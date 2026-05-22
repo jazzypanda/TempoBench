@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-05-19T14:50:55.833597+00:00",
+  "dataset": "dvsgesture",
+  "format": "binary dense spike cache derived from count cache",
+  "labels_test": {
+    "0": 24,
+    "1": 24,
+    "2": 24,
+    "3": 24,
+    "4": 24,
+    "5": 24,
+    "6": 24,
+    "7": 24,
+    "8": 24,
+    "9": 24,
+    "10": 24
+  },
+  "labels_train": {
+    "0": 97,
+    "1": 98,
+    "2": 98,
+    "3": 98,
+    "4": 98,
+    "5": 98,
+    "6": 98,
+    "7": 98,
+    "8": 98,
+    "9": 98,
+    "10": 98
+  },
+  "num_features": 2048,
+  "path": "/root/autodl-tmp/datasets/processed/dvsgesture/dvsgesture_t20_s4_full_binary.npz",
+  "source_count_cache": "/root/autodl-tmp/datasets/processed/dvsgesture/dvsgesture_t20_s4_full.npz",
+  "test_nonzero_fraction": 0.5306853323271781,
+  "test_size": 264,
+  "time_bins": 20,
+  "train_nonzero_fraction": 0.4939710866774025,
+  "train_size": 1077
+}

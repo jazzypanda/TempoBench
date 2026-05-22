@@ -1,0 +1,43 @@
+{
+  "class_counts": [
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273,
+    273
+  ],
+  "name": "shd_norm",
+  "num_classes": 20,
+  "path": "/root/autodl-tmp/datasets/raw/temporal-shd/shd_norm.mat",
+  "spike_rate": 0.021026786416769028,
+  "split_sizes": {
+    "all": 5460,
+    "test": 819,
+    "train": 3276,
+    "unused": 546,
+    "val": 819
+  },
+  "x_shape_neuron_time": [
+    5460,
+    224,
+    100
+  ],
+  "y_shape": [
+    5460
+  ]
+}

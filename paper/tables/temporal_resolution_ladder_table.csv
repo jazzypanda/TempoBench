@@ -1,0 +1,9 @@
+Artifact path,Balanced acc,Blocks,Chance,Dataset,Interpretation,R_block,Temporal clean,Test acc,n
+results/autodl_5090_2/temporal_resolution_ladder_20260521,0.0600 +/- 0.0029,2,0.0286,SSC,too coarse; temporal resolution still needed,0.1470 +/- 0.0141,0.2459,0.0605 +/- 0.0031,3
+results/autodl_5090_2/temporal_resolution_ladder_20260521,0.0881 +/- 0.0007,4,0.0286,SSC,too coarse; temporal resolution still needed,0.2718 +/- 0.0082,0.2459,0.0876 +/- 0.0018,3
+results/autodl_5090_2/temporal_resolution_ladder_20260521,0.1460 +/- 0.0063,8,0.0286,SSC,partial recovery; use temporal-resolution language,0.5376 +/- 0.0258,0.2459,0.1454 +/- 0.0056,3
+results/autodl_5090_2/temporal_resolution_ladder_20260521,0.1889 +/- 0.0039,16,0.0286,SSC,coarse envelope recovers much but not all utility,0.7393 +/- 0.0202,0.2459,0.1893 +/- 0.0044,3
+results/autodl_5090_2/temporal_resolution_ladder_20260521,0.0724 +/- 0.0116,2,0.0500,Temporal-SHD,too coarse; temporal resolution still needed,0.0508 +/- 0.0294,0.4758,0.0716 +/- 0.0125,3
+results/autodl_5090_2/temporal_resolution_ladder_20260521,0.2616 +/- 0.0150,4,0.0500,Temporal-SHD,partial recovery; use temporal-resolution language,0.5173 +/- 0.0312,0.4758,0.2702 +/- 0.0133,3
+results/autodl_5090_2/temporal_resolution_ladder_20260521,0.4524 +/- 0.0026,8,0.0500,Temporal-SHD,coarse envelope nearly sufficient; avoid precise-timing claim,0.9474 +/- 0.0131,0.4758,0.4534 +/- 0.0056,3
+results/autodl_5090_2/temporal_resolution_ladder_20260521,0.5048 +/- 0.0174,16,0.0500,Temporal-SHD,coarse envelope nearly sufficient; avoid precise-timing claim,1.0745 +/- 0.0464,0.4758,0.5075 +/- 0.0198,3

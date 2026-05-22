@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tempobench"
+version = "0.1.0"
+description = "Audit tools for count shortcuts and temporal-resolution claims in spiking neural networks."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Meng Li"},
+]
+dependencies = [
+  "h5py",
+  "matplotlib",
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "scipy",
+  "snntorch",
+  "tonic",
+  "torch",
+  "tqdm",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+

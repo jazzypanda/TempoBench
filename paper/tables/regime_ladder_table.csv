@@ -1,0 +1,5 @@
+dataset,domain,temporal_model,count_clean,temporal_shuffle,temporal_clean,tius_shuffle,role
+Classic SHD,speech,RecurrentLIFSNN,0.5392,0.3154,0.7666,0.6298,Mixed count shortcut plus timing signal
+Temporal-SHD,speech,RecurrentLIFSNN,0.0537,0.0562,0.4758,0.9857,Timing-dominant controlled speech
+SSC,speech,RecurrentLIFSNN,0.0270,0.0303,0.2459,0.9918,Independent timing-dominant speech
+DVS-Gesture,event vision,RecurrentLIFSNN,0.6313,0.6679,0.6932,0.0419,Shortcut-heavy event-vision boundary

@@ -1,0 +1,3 @@
+method,seed,dataset_name,model,hidden_dim,epochs,clean_acc,jitter2_acc,shuffle_acc,reverse_acc,tius_jitter2,tius_shuffle,ece,spike_rate,source_file
+CE,0,shd_norm,recurrent_lif_snn,256,20,0.46398046612739563,0.4139194190502167,0.05616605654358864,0.08058608323335648,0.12092610925698484,0.9851054408405561,0.04416382685303688,0.06857454776763916,results/autodl_v100/temporal_shd/bestval_jitter_sweep/temporal_shd_reclif_seed0_h256_20ep_bestval_jitter_sweep.json
+CTC-light,0,shd_norm,recurrent_lif_snn,256,20,0.4395604431629181,0.4114774167537689,0.04029304161667824,0.0793650820851326,0.07208900929760101,1.0249177208663924,0.03957001119852066,0.06433306634426117,results/autodl_v100/temporal_shd/ctc/temporal_shd_ctc_light_reclif_h256_20ep_seed0.json

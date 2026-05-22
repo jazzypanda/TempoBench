@@ -1,0 +1,17 @@
+method,metric,description,direction,mean,std,n
+CE,clean_acc,Accuracy on clean Temporal-SHD,higher,0.46398046612739563,0.0,1
+CE,jitter2_acc,Accuracy under rate-preserving circular jitter +/-2 bins,higher,0.4139194190502167,0.0,1
+CE,shuffle_acc,Accuracy after rate-preserving temporal shuffle,lower,0.05616605654358864,0.0,1
+CE,reverse_acc,Accuracy after time reversal,lower,0.08058608323335648,0.0,1
+CE,tius_jitter2,Temporal instability under jitter2,lower,0.12092610925698484,0.0,1
+CE,tius_shuffle,Temporal instability under shuffle,higher,0.9851054408405561,0.0,1
+CE,ece,Expected calibration error,lower,0.04416382685303688,0.0,1
+CE,spike_rate,Mean spike rate,lower,0.06857454776763916,0.0,1
+CTC-light,clean_acc,Accuracy on clean Temporal-SHD,higher,0.4395604431629181,0.0,1
+CTC-light,jitter2_acc,Accuracy under rate-preserving circular jitter +/-2 bins,higher,0.4114774167537689,0.0,1
+CTC-light,shuffle_acc,Accuracy after rate-preserving temporal shuffle,lower,0.04029304161667824,0.0,1
+CTC-light,reverse_acc,Accuracy after time reversal,lower,0.0793650820851326,0.0,1
+CTC-light,tius_jitter2,Temporal instability under jitter2,lower,0.07208900929760101,0.0,1
+CTC-light,tius_shuffle,Temporal instability under shuffle,higher,1.0249177208663924,0.0,1
+CTC-light,ece,Expected calibration error,lower,0.03957001119852066,0.0,1
+CTC-light,spike_rate,Mean spike rate,lower,0.06433306634426117,0.0,1

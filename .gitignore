@@ -1,0 +1,35 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local datasets, checkpoints, and rerun outputs.
+datasets/
+runs/
+checkpoints/
+logs/
+wandb/
+outputs/
+
+# Large generated arrays or model states should not be committed by accident.
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.h5
+*.mat
+
+# LaTeX/build leftovers if manuscript assets are regenerated locally.
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+

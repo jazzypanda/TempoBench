@@ -1,0 +1,13 @@
+{
+  "datasets": [
+    {
+      "bytes": 122309712,
+      "downloaded_at": "2026-05-18T11:20:07.581795+00:00",
+      "filename": "shd_norm.mat",
+      "md5": "e2ee825f4ded786cbaafb2c3c0986125",
+      "name": "shd_norm",
+      "path": "/root/autodl-tmp/datasets/raw/temporal-shd/shd_norm.mat",
+      "url": "https://zenodo.org/record/16153275/files/shd_norm.mat"
+    }
+  ]
+}

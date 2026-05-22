@@ -1,0 +1,49 @@
+{
+  "classes": [
+    "Hand clapping",
+    "Right hand wave",
+    "Left hand wave",
+    "Right arm cw",
+    "Right arm ccw",
+    "Left arm cw",
+    "Left arm ccw",
+    "Arm roll",
+    "Air drums",
+    "Air guitar",
+    "Other gestures"
+  ],
+  "created_at": "2026-05-18T19:20:41.720189+00:00",
+  "dataset": "DVS-Gesture",
+  "files": {
+    "ibmGestureTest.tar.gz": {
+      "md5": "56070e45dadaa85fff82e0fbfbc06de5",
+      "path": "/root/autodl-tmp/datasets/raw/dvsgesture/DVSGesture/ibmGestureTest.tar.gz",
+      "size": 691455012
+    },
+    "ibmGestureTrain.tar.gz": {
+      "md5": "3a8f0d4120a166bac7591f77409cb105",
+      "path": "/root/autodl-tmp/datasets/raw/dvsgesture/DVSGesture/ibmGestureTrain.tar.gz",
+      "size": 2443675558
+    }
+  },
+  "first_test_sample": {
+    "dtype": "[('x', '<i2'), ('y', '<i2'), ('p', '?'), ('t', '<i8')]",
+    "num_events": 312461,
+    "target": 8
+  },
+  "first_train_sample": {
+    "dtype": "[('x', '<i2'), ('y', '<i2'), ('p', '?'), ('t', '<i8')]",
+    "num_events": 558610,
+    "target": 8
+  },
+  "format": "Tonic preprocessed npy tarballs",
+  "root": "/root/autodl-tmp/datasets/raw/dvsgesture",
+  "sensor_size": [
+    128,
+    128,
+    2
+  ],
+  "source": "https://zenodo.org/records/8060604",
+  "test_len": 264,
+  "train_len": 1077
+}

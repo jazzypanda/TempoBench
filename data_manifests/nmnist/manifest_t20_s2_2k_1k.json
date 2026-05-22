@@ -1,0 +1,11 @@
+{
+  "dataset": "nmnist",
+  "num_features": 578,
+  "path": "/root/autodl-tmp/datasets/processed/nmnist/nmnist_t20_s2_2k_1k.npz",
+  "spatial_downsample": 2,
+  "test_size": 1000,
+  "test_spike_rate": 0.36917941176470587,
+  "time_bins": 20,
+  "train_size": 2000,
+  "train_spike_rate": 0.36220229238754326
+}

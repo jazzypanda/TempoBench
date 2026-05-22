@@ -1,0 +1,23 @@
+{
+  "argv": {
+    "batch_size": 512,
+    "datasets": "temporal_shd,ssc,classic_shd,dvsgesture_t20_binary",
+    "device": "cuda",
+    "dry_run": false,
+    "epochs_formal": 50,
+    "epochs_pilot": 35,
+    "formal_seeds": "0,1,2,3,4,5,6,7",
+    "lr": 0.001,
+    "neural_transforms": "raw,log1p,zscore,l2",
+    "output_root": "/root/autodl-tmp/runs/neuro_count_ceiling_20260521/classical",
+    "pilot_seed": 0,
+    "run_classical": true,
+    "run_neural": false,
+    "top_k": 3
+  },
+  "created_at": "2026-05-21T12:19:03.653060+00:00",
+  "cuda_available": true,
+  "host": "autodl-container-5c264ba7bd-35ac1a0f",
+  "script": "/root/TempoBench-SNN/scripts/run_neuro_count_ceiling_audit.py",
+  "sklearn_available": true
+}

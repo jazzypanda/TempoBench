@@ -1,0 +1,68 @@
+{
+  "num_classes": 20,
+  "path": "/root/autodl-tmp/datasets/processed/shd_classic/shd_classic_t100.npz",
+  "test_class_counts": [
+    103,
+    108,
+    105,
+    102,
+    116,
+    110,
+    109,
+    109,
+    114,
+    103,
+    122,
+    121,
+    121,
+    120,
+    115,
+    112,
+    118,
+    121,
+    123,
+    112
+  ],
+  "test_nonzero_fraction": 0.10415384906612822,
+  "test_spike_rate": 0.11756349066128217,
+  "train_class_counts": [
+    406,
+    401,
+    404,
+    407,
+    393,
+    399,
+    400,
+    400,
+    395,
+    406,
+    411,
+    412,
+    412,
+    413,
+    418,
+    421,
+    415,
+    412,
+    410,
+    421
+  ],
+  "train_nonzero_fraction": 0.09814988614867232,
+  "train_spike_rate": 0.1120885377986408,
+  "x_test_shape": [
+    2264,
+    700,
+    100
+  ],
+  "x_train_shape": [
+    8156,
+    700,
+    100
+  ],
+  "y_test_shape": [
+    2264
+  ],
+  "y_train_shape": [
+    8156
+  ]
+}

@@ -1,0 +1,6 @@
+stage,comparison,delta_auc,readout
+Pilot signal,Temporal-SHD 3-seed CTC-tiny vs CE,0.0024,Tempting but small positive signal
+Seed extension,Temporal-SHD 8-seed CTC-tiny vs CE,-0.0004,AUC advantage disappears
+Independent dataset,SSC CTC-tiny vs jitter augmentation,-0.0042,Combined objective does not replicate
+Component lead,Temporal-SHD CTC-no-counter vs CE,0.0088,Consistency-only survives as mechanism lead
+Component lead,SSC CTC-no-KL vs jitter augmentation,0.0017,Counter-entropy-only survives on SSC

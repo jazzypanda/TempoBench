@@ -1,0 +1,9 @@
+{
+  "num_neurons": 700,
+  "path": "/root/autodl-tmp/datasets/processed/shd_classic/shd_classic_t100.npz",
+  "test_size": 2264,
+  "test_spike_rate": 0.11756349066128217,
+  "time_bins": 100,
+  "train_size": 8156,
+  "train_spike_rate": 0.1120885377986408
+}

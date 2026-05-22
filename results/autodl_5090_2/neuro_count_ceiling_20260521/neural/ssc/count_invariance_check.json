@@ -1,0 +1,18 @@
+{
+  "circular_jitter_4": {
+    "max_abs_count_diff": 0.0,
+    "passed": true
+  },
+  "feature_independent_shuffle": {
+    "max_abs_count_diff": 0.0,
+    "passed": true
+  },
+  "global_time_shuffle": {
+    "max_abs_count_diff": 0.0,
+    "passed": true
+  },
+  "time_reverse": {
+    "max_abs_count_diff": 0.0,
+    "passed": true
+  }
+}

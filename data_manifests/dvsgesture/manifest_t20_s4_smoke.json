@@ -1,0 +1,11 @@
+{
+  "dataset": "dvsgesture",
+  "num_features": 2048,
+  "path": "/root/autodl-tmp/datasets/processed/dvsgesture/dvsgesture_t20_s4_smoke.npz",
+  "spatial_downsample": 4,
+  "test_size": 100,
+  "test_spike_rate": 9.945384765625,
+  "time_bins": 20,
+  "train_size": 200,
+  "train_spike_rate": 8.205198852539063
+}
